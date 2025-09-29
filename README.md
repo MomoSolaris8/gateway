@@ -1,1 +1,1 @@
-# discoveryserver
+# gateway
