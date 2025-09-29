@@ -1,4 +1,4 @@
-package com.momoio.discoveryserver.security;
+package com.momoio.gateway.security;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

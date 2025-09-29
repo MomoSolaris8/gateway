@@ -1,4 +1,4 @@
-package com.momoio.discoveryserver.model;
+package com.momoio.gateway.model;
 
 import lombok.*;
 

@@ -1,4 +1,4 @@
-package com.momoio.discoveryserver;
+package com.momoio.gateway;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

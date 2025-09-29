@@ -1,4 +1,4 @@
-package com.momoio.discoveryserver.security;
+package com.momoio.gateway.handler;
 
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
@@ -9,6 +9,8 @@ import org.springframework.stereotype.Component;
 
 import java.io.IOException;
 
+import static com.momoio.gateway.utils.RequestUtils.handleErrorResponse;
+
 /**
  * @author Momo
  * @version 1.0
@@ -16,19 +18,10 @@ import java.io.IOException;
  * @since 29.09.25
  */
 @Component
-public class DiscoveryAccessDeniedHandler implements AccessDeniedHandler {
+public class GatewayAccessDeniedHandler implements AccessDeniedHandler {
 
     @Override
     public void handle(HttpServletRequest request, HttpServletResponse response, AccessDeniedException exception) throws IOException, ServletException {
-        response.setStatus(HttpServletResponse.SC_FORBIDDEN);
-        var writer = response.getWriter();
-        writer.println("HTTP Status 403 - " + exception.getMessage());
-        //response.setContentType("TEXT/HTML");
-        /*writer.println("""
-                <html>
-                <head>
-                </head>
-                </html>
-                """);*/
+        handleErrorResponse(request, response, exception);
     }
 }

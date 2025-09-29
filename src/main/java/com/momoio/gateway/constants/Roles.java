@@ -1,4 +1,4 @@
-package com.momoio.discoveryserver.constants;
+package com.momoio.gateway.constants;
 
 /**
  * @author Momo

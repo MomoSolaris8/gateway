@@ -1,4 +1,4 @@
-package com.momoio.discoveryserver.query;
+package com.momoio.gateway.query;
 
 /**
  * @author Momo

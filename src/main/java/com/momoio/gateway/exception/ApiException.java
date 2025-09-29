@@ -1,4 +1,4 @@
-package com.momoio.discoveryserver.exception;
+package com.momoio.gateway.exception;
 
 /**
  * @author Momo
